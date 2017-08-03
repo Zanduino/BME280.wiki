@@ -14,5 +14,13 @@
 [reset()](https://github.com/SV-Zanshin/BME280/wiki/reset())  
 ## Public Variables
 -none-    
+## Enumerated Types
+[Modes](https://github.com/SV-Zanshin/BME280/wiki/enumerated)  
+[Sensors](https://github.com/SV-Zanshin/BME280/wiki/enumerated)  
+[Oversampling](https://github.com/SV-Zanshin/BME280/wiki/enumerated)  
+[IIR Filters](https://github.com/SV-Zanshin/BME280/wiki/enumerated)  
+[Inactive Times](https://github.com/SV-Zanshin/BME280/wiki/enumerated)  
+[Measure Times](https://github.com/SV-Zanshin/BME280/wiki/enumerated)  
+
 ## Example Programs
 [I2CDemo.ino](https://github.com/SV-Zanshin/BME280/wiki/I2CDemo.ino)  
