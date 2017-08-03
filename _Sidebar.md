@@ -15,7 +15,7 @@
 ## Public Variables
 -none-    
 ## Enumerated Types
-[Modes](https://github.com/SV-Zanshin/BME280/wiki/enumerated)  
+[Modes](https://github.com/SV-Zanshin/BME280/wiki/enumerated#modes)  
 [Sensors](https://github.com/SV-Zanshin/BME280/wiki/enumerated)  
 [Oversampling](https://github.com/SV-Zanshin/BME280/wiki/enumerated)  
 [IIR Filters](https://github.com/SV-Zanshin/BME280/wiki/enumerated)  
