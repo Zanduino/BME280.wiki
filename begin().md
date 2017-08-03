@@ -9,7 +9,7 @@ If called with no parameters the library assumes an I2C connection using address
 
     BME280_Class BME280;  // Instantiate class    
     ...    
-    while (!BME280.begin()) {                                      // Loop until sensor found
-      Serial.println("Error, unable to find or identify BME280."); // Show error message
-      delay(5000);                                                 // Wait 5 seconds before retrying
+    while (!BME280.begin()) {                          // Loop until found
+      Serial.println("Error, unable to find BME280."); // Show error message
+      delay(5000);                                     // Wait 5 seconds 
     } // of if-then we can't initialize or find the device
