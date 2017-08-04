@@ -20,6 +20,6 @@ Any value apart from 0, 1, 2 or 3 is ignored.
       Serial.println("Error, unable to find BME280."); // Show error message
       delay(5000);                                     // Wait 5 seconds 
     } // of if-then we can't initialize or find the device
-    uint8 deviceMode = mode(NormalMode); // Set normal mode
+    uint8 deviceMode = BME280.mode(NormalMode); // Set normal mode
     Serial.print("BME280 mode is now ");
     Serial.println(deviceMode);
