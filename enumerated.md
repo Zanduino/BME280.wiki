@@ -9,7 +9,7 @@ The functions [setOversampling()](https://github.com/SV-Zanshin/BME280/wiki/setO
 The functions [setOversampling()](https://github.com/SV-Zanshin/BME280/wiki/setOversampling()) and [getOversampling()](https://github.com/SV-Zanshin/BME280/wiki/getOversampling()) allow oversampling rates to be set for each of the 3 sensing components of the BME280, the keywords that can be used as parameters here are: "_SensorOff_", "_Oversample1_", "_Oversample2_", "_Oversample4_", "_Oversample8_" and "_Oversample16_" to indicate which level of oversampling to use.
 ### IIR Filters
 The [iirFilter()](https://github.com/SV-Zanshin/BME280/wiki/iirFilter()) function allows setting the [IIR filter](https://en.wikipedia.org/wiki/Infinite_impulse_response) value. The keywords that can be used as parameters here are: "_IIROff_", "_IIR2_", "_IIR4_", "_IIR8_" and "_IIR16_".
-### Inactive Times#
+### Inactive Times
 The [inactiveTime()](https://github.com/SV-Zanshin/BME280/wiki/inactiveTime()) function allows setting the pause time between measurements while in normal mode to a number of possible values: "_inactiveHalf_", "_inactive63ms_", "_inactive125ms_", "_inactive250ms_", "_inactive500ms_", "_inactive1000ms_", "_inactive10ms_", "_inactive20ms_".
 ### Measure Times
 The [measurementTime()](https://github.com/SV-Zanshin/BME280/wiki/measurementTime()) function returns the computed time it takes to perform one measurement cycle. There are two values that can be used as the parameter, either "_TypicalMeasure_" or "_MaximumMeasure_" to return either the typical time or the maximum possible measurement time.
