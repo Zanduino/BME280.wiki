@@ -20,5 +20,5 @@ Any other value is ignored.
       Serial.println("Error, unable to find BME280."); // Show error message
       delay(5000);                                     // Wait 5 seconds 
     } // of if-then we can't initialize or find the device
-    uint8 deviceMode = mode(NormalMode); // Set normal mode
-    iirFilter(IIR8); // Set IIR Filtering to 8x
+    uint8 deviceMode = BME280.mode(NormalMode); // Set normal mode
+    BME280.iirFilter(IIR8); // Set IIR Filtering to 8x
