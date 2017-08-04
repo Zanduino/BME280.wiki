@@ -1,7 +1,8 @@
-### _[success=]_  begin();           // for I2C
-### _[success=]_  begin(_[SS]_); // SS (Slave Select) Pin for HW SPI
-### _[success=]_  begin(_[SS]_,_[MISO]_,_[MOSI]_,_[SCK]_); // SW SPI
-
+***
+_[success=]_  **begin();**           // for I2C  
+_[success=]_  **begin(**_SS_**);** // SS (Slave Select) Pin for HW SPI  
+_[success=]_  **begin(**_SS_,_MISO_,_MOSI_,_SCK_**);** // SW SPI  
+***
 This function initializes the BME280 device using one of the 3 available protocols:
 1. **I2C**  
 By default the I2C address of the BME280 is hard-wired to 0x76 or 0x77 although the address might something completely different when using an I2C expander. The library will search all possible I2C addresses until it finds the first BME280 and will use that device.
