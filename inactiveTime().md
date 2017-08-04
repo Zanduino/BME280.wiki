@@ -23,5 +23,5 @@ Any other value is ignored.
       Serial.println("Error, unable to find BME280."); // Show error message
       delay(5000);                                     // Wait 5 seconds 
     } // of if-then we can't initialize or find the device
-    uint8 deviceMode = mode(NormalMode); // Set normal mode
-    inactiveTime(inactive250ms); // Set inactive time between measures
+    uint8 deviceMode = BME280.mode(NormalMode); // Set normal mode
+    BME280.inactiveTime(inactive250ms); // Set inactive time between measures
