@@ -1,6 +1,6 @@
-## _[success=]_  begin();           // for I2C
-## _[success=]_  begin(_[SS]_); // SS (Slave Select) Pin for HW SPI
-## _[success=]_  begin(_[SS]_,_[MISO]_,_[MOSI]_,_[SCK]_); // SW SPI
+### _[success=]_  begin();           // for I2C
+### _[success=]_  begin(_[SS]_); // SS (Slave Select) Pin for HW SPI
+### _[success=]_  begin(_[SS]_,_[MISO]_,_[MOSI]_,_[SCK]_); // SW SPI
 
 This function initializes the BME280 device using one of the 3 available protocols:
 1. **I2C**  
@@ -10,6 +10,7 @@ When called with just one parameter it will use hardware SPI and the pin paramet
 3. **Software SPI**  
 When called with 4 parameters then software SPI is used and the 4 pins are assigned accordingly.
 
+The function has an optional return value which is TRUE when the device has been located and initialized, otherwise a FALSE will be returned.
 ***
 
 ### Example:
