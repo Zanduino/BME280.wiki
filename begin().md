@@ -1,7 +1,14 @@
-## _[success=]_  begin(_[I2C address]_);
+## _[success=]_  begin();           // for I2C
+## _[success=]_  begin(_[SS]_); // SS (Slave Select) Pin for HW SPI
+## _[success=]_  begin(_[SS]_,_[MISO]_,_[MOSI]_,_[SCK]_); // SW SPI
 
-This function initializes the BME280 device and the parameters used, if any, determine which interface is used. The BME280 supports both I2C and SPI protocols.
-If called with no parameters the library assumes an I2C connection using address 0x77. The BME280 can have two possible addresses, either 0x76 when "SDO" is pulled to ground or 0x77 when "SDO" is  pulled to VIn. If the alternate 0x76 address is used or a completely different address is specified (as can happen when using an I2C expander) then this can be passed to the begin() function.
+This function initializes the BME280 device using one of the 3 available protocols:
+1. **I2C**  
+By default the I2C address of the BME280 is hard-wired to 0x76 or 0x77 although the address might something completely different when using an I2C expander. The library will search all possible I2C addresses until it finds the first BME280 and will use that device.
+2. **Hardware SPI**  
+When called with just one parameter it will use hardware SPI and the pin parameter passed in is the SS pin, or "Slave Select" pin.
+3. **Software SPI**  
+When called with 4 parameters then software SPI is used and the 4 pins are assigned accordingly.
 
 ***
 
@@ -9,7 +16,7 @@ If called with no parameters the library assumes an I2C connection using address
 
     BME280_Class BME280;  // Instantiate class    
     ...    
-    while (!BME280.begin()) {                          // Loop until found
+    while (!BME280.begin()) {                          // Find on I2C bus
       Serial.println("Error, unable to find BME280."); // Show error message
       delay(5000);                                     // Wait 5 seconds 
     } // of if-then we can't initialize or find the device
