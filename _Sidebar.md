@@ -24,4 +24,6 @@
 
 ## Example Programs
 [I2CDemo.ino](https://github.com/SV-Zanshin/BME280/wiki/I2CDemo.ino)  
+[SPIDemo.ino](https://github.com/SV-Zanshin/BME280/wiki/SPIDemo.ino)  
+[SoftSPIDemo.ino](https://github.com/SV-Zanshin/BME280/wiki/SoftSPIDemo.ino)  
 
