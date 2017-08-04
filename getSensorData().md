@@ -18,7 +18,7 @@ This returns the most recent readings from the BME280. The function will wait fo
       delay(5000);                                     // Wait 5 seconds 
     } // of if-then we can't initialize or find the device
     BME280.setOversample(TemperatureSensor,Oversample16); // 16x sampling to temperature
-    BME280.setOversample(HumiditySensor,SensorOff); // Don't measure humdity
+    BME280.setOversample(HumiditySensor,SensorOff); // Don't measure humidity
     BME280.setOversample(PressurSensor,Oversample8); // 8x oversampling for pressure
     uint8 deviceMode = BME280.mode(NormalMode); // Set normal mode
     int32_t temperature,humidity,pressure;
