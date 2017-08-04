@@ -1,5 +1,5 @@
 ***
-_[mode=]_  **mode([**_mode_**]);**  
+_[newMode=]_  **mode([**_modeToUse_**]);**  
 ***
 This sets or returns the operating mode of the BME280. When called with no parameter the current mode is returned, when called with a valid mode the mode is set and that value is returned. The return value is optional.  The BME280 has the following operating modes and an [enumerated type](https://github.com/SV-Zanshin/BME280/wiki/enumerated#modes) has clear-text values which can be used instead of the numeric equivalents:
 1. **Sleep Mode**  
