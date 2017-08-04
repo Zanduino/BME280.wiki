@@ -25,8 +25,8 @@ Any value other value is ignored.
       Serial.println("Error, unable to find BME280."); // Show error message
       delay(5000);                                     // Wait 5 seconds 
     } // of if-then we can't initialize or find the device
-    setOversample(TemperatureSensor,Oversample16); // 16x sampling to temperature
-    uint8 deviceMode = mode(NormalMode); // Set normal mode
+    BME280.setOversample(TemperatureSensor,Oversample16); // 16x sampling to temperature
+    uint8 deviceMode = BME280.mode(NormalMode); // Set normal mode
     ...
     Serial.print("Oversampling for the temperature sensor is ");
-    Serial.println(getOversample(TemperatureSensor);
+    Serial.println(BME280.getOversample(TemperatureSensor);
