@@ -1,4 +1,4 @@
-*Arduino* sketch to read and display measurements from the Bosch BME280 sensor. The sensor is connected to the Arduino using the processor's I2C pins and the library uses the Arduino's standard [I2C library](https://www.arduino.cc/en/Reference/Wire).
+*Arduino* sketch to read and display measurements from the Bosch BME280 sensor. The sensor is connected to the Arduino using the processor's I2C pins and the library uses the Arduino's standard [I2C library](https://www.arduino.cc/en/Reference/Wire).  
 <img src="https://github.com/SV-Zanshin/BME280/blob/master/Images/Micro_BME280_bb.png" align="center" width="50%"/> 
 ## Compatibility
 No special processor-dependent calls are used and thus this sketch should run on any of the Arduino systems. The serial port speed defaults to 115200 baud. The 2 I2C wires/pins (_SDA_ and _SCL_) are in different locations dependent upon the processor or Arduino board in use and the example board shown above is for an Arduino Micro. The library has been tested on an Arduino Micro, Arduino ATMega 2560 and an Arduino UNO.
