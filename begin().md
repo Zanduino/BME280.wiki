@@ -41,7 +41,7 @@ The I2C bus defaults to the slowest speed, 100KHz. The Bosch sensor can go much 
 
     BME280_Class BME280;  // Instantiate class    
     ...    
-    while (!BME280.begin()) {                          // Find on I2C bus
+    while (!BME280.begin(I2C_FAST_MODE_PLUS)) {        // Find on I2C bus
       Serial.println("Error, unable to find BME280."); // Show error message
       delay(5000);                                     // Wait 5 seconds 
     } // of if-then we can't initialize or find the device
