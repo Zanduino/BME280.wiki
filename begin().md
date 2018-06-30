@@ -7,7 +7,7 @@ This function initializes the BME280 device using one of the 3 available protoco
 1. **I2C**  
 By default the I2C address of the BME280 is hard-wired to 0x76 or 0x77 although the address might something completely different when using an I2C expander. The library will search all possible I2C addresses until it finds the first BME280 and will use that device.
 2. **Hardware SPI**  
-When called with just one parameter it will use hardware SPI and the pin parameter passed in is the SS pin, or "Slave Select" pin.
+When called with just one parameter it will use hardware SPI and the pin parameter passed in is the SS pin, or "Slave Select" pin. This parameter must be an unsigned small integer.
 3. **Software SPI**  
 When called with 4 parameters then software SPI is used and the 4 pins are assigned accordingly.
 
