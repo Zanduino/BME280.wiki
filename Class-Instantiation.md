@@ -1,6 +1,6 @@
 ## BME280();
 
-The BME280 class instantiation has no parameters required for instantiation. The device itself isn't initialized until the [begin()](https://github.com/SV-Zanshin/BME280/wiki/begin()) method is called.
+The BME280 class instantiation has no parameters required for instantiation. The device itself isn't initialized until the [begin()](https://github.com/Zanduino/BME280/wiki/begin()) method is called.
 
 ***
 

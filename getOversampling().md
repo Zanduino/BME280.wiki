@@ -1,12 +1,12 @@
 ***
 _oversamplingRate_ = **getOversampling(**_sensor_**);**  
 ***
-This returns the oversampling rate for one of the 3 different sensors on the BME280. The "_sensor_" parameter can be specified using an integer value as below or using the [enumerated type](https://github.com/SV-Zanshin/BME280/wiki/enumerated#sensor-types):
+This returns the oversampling rate for one of the 3 different sensors on the BME280. The "_sensor_" parameter can be specified using an integer value as below or using the [enumerated type](https://github.com/Zanduino/BME280/wiki/enumerated#sensor-types):
 * Use 0 or the enumerated variable **TemperatureSensor**  
 * Use 1 or the enumerated variable **HumiditySensor**  
 * Use 2 or the enumerated variable **PressureSensor**  
 
-The current oversampling rate is returned as an unsigned byte with the following numeric or [enumerated type](https://github.com/SV-Zanshin/BME280/wiki/enumerated#oversampling-types) values:
+The current oversampling rate is returned as an unsigned byte with the following numeric or [enumerated type](https://github.com/Zanduino/BME280/wiki/enumerated#oversampling-types) values:
 * 0 or the enumerated variable **SensorOff**   when sensor is turned off
 * 1 or the enumerated variable **Oversample1** for no oversampling  
 * 2 or the enumerated variable **Oversample2** for 2x oversampling   

@@ -1,7 +1,7 @@
 ***
 **reset();**  
 ***
-This performs a hardware reset of the BME280 and then run the [begin()](https://github.com/SV-Zanshin/BME280/wiki/begin()) for the communication method that was used (I2C, hardware SPI or software SPI)
+This performs a hardware reset of the BME280 and then run the [begin()](https://github.com/Zanduino/BME280/wiki/begin()) for the communication method that was used (I2C, hardware SPI or software SPI)
 ***
 
 ### Example:

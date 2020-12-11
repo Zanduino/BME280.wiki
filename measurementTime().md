@@ -1,7 +1,7 @@
 ***
 _microsTime=_  **measurementTime(**[_option_]**)**;  
 ***
-This returns the time in microseconds as an unsigned int32 in which the current settings in normal mode will take for one measurement cycle. This include times it takes to measure temperature, humidity and pressure as well as the inactive time between measurement in normal mode. The datasheet for the BME280 specifies both a typical and a maximum time, and the _option_ is an [enumerated type](https://github.com/SV-Zanshin/BME280/wiki/enumerated#measure-time) or numeric values as listed here can be used:  
+This returns the time in microseconds as an unsigned int32 in which the current settings in normal mode will take for one measurement cycle. This include times it takes to measure temperature, humidity and pressure as well as the inactive time between measurement in normal mode. The datasheet for the BME280 specifies both a typical and a maximum time, and the _option_ is an [enumerated type](https://github.com/Zanduino/BME280/wiki/enumerated#measure-time) or numeric values as listed here can be used:  
 
 0 or **TypicalMeasure**   for typical times, and   
 1 or **MaximumMeasure**   for maximual time.  

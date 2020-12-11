@@ -1,7 +1,7 @@
 ***
 _[inactiveCode=]_  **inactiveTimer([**_inactiveTimeSetting_**]);**  
 ***
-This sets or returns the current inactiveTime setting which determines, in [normal mode](https://github.com/SV-Zanshin/BME280/wiki/mode()) how long to pause between making active measurements. Either the [enumerated type](https://github.com/SV-Zanshin/BME280/wiki/enumerated#inactive-times) or numeric values as listed here can be used:  
+This sets or returns the current inactiveTime setting which determines, in [normal mode](https://github.com/Zanduino/BME280/wiki/mode()) how long to pause between making active measurements. Either the [enumerated type](https://github.com/Zanduino/BME280/wiki/enumerated#inactive-times) or numeric values as listed here can be used:  
 
 0 or **inactiveHalf**   to use  0.5ms  
 1 or **inactive63ms**   to use 62.5ms  
